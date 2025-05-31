@@ -1,10 +1,10 @@
 ---
 
 <p align="center">
-  <sub>
+  <span style="font-size:1.04em;">
     Projeto SLPIRES.COM – Prova de Conceito para o TCC em Tecnologia em Sistemas de Computação<br>
     Universidade Federal Fluminense – Instituto de Computação / Fundação CECIERJ<br>
     &copy; 2025 – Autor: Sérgio Luís de Oliveira Pires &nbsp;|&nbsp; Orientador: Prof. Leandro Soares de Sousa<br>
-    Última atualização: <!--TIMESTAMP-->
-  </sub>
+  </span>
 </p>
+
