@@ -1,59 +1,53 @@
-# TCC SLPIRES.COM – Wiki Oficial do Projeto
+# 🏠 TCC SLPIRES.COM – Wiki Oficial
+
+Bem-vindo à Wiki do projeto **SLPIRES.COM**, desenvolvido como parte do Trabalho de Conclusão de Curso em **Tecnologia em Sistemas de Computação – UFF**.
+
+O projeto apresenta um **protótipo web funcional (MVP)** que demonstra, de forma simplificada, a automação e a validação de aspectos operacionais relacionados à folha de pagamento, em contexto empresarial simulado.
+
+> Versão pública do sistema: **https://tcc.slpires.com**
 
 ---
 
-## 🎯 Objetivo do Projeto
+## 🎯 Propósito desta Wiki
 
-Desenvolver um protótipo web funcional para identificação e recuperação de créditos pagos indevidamente na folha de pagamento de empregados, com validações baseadas na CLT, modelagem de dados simplificada e foco na automação de processos operacionais.
+Esta Wiki funciona como ponto central de consulta para:
 
----
+- visão geral do projeto;
+- informações institucionais;
+- documentação complementar essencial;
+- links para acesso ao sistema e ao repositório.
 
-## 📚 Estrutura desta Wiki
-
-Aqui você encontra todos os documentos, artefatos e orientações essenciais para consulta, implementação, auditoria e evolução do projeto, incluindo:
-
-- **Resumo do Projeto**
-- **Manual do Usuário**
-- **Instruções de Instalação e Execução**
-- **Modelo de Dados e Scripts SQL**
-- **Diagramas de Arquitetura e Fluxos**
-- **Plano de Testes e Evidências**
-- **Lista de Requisitos**
-- **Histórico de Versões**
-- **Checklist do Kanban**
-- **Referências e Documentação Acadêmica**
+O conteúdo será atualizado conforme o avanço da redação oficial do TCC e da documentação técnica.
 
 ---
 
-## 🖥️ Sobre o sistema
+## 📦 Escopo Geral (visão macro)
 
-- **Tecnologias empregadas:** PHP procedural, HTML5, CSS3, MySQL, XAMPP (ambiente local), HostGator (produção), GitHub (versionamento e documentação).
-- **Metodologia:** Abordagem baseada no Manifesto Ágil, entregas incrementais, registro de decisões via Kanban (GitHub Projects) e documentação aberta.
-- **Arquitetura:** Separação por camadas (MVC simplificado), modularização, dados simulados e interface responsiva.
+- Protótipo web com foco em automação de processos ligados à folha de pagamento.
+- Ambiente acadêmico e controlado, com dados simulados.
+- Organização do código-fonte em estrutura modular, registrada no repositório GitHub.
+- Separação clara entre:
+  - documento acadêmico (TCC em PDF), e
+  - artefatos técnicos (código, scripts, logs e documentação complementar).
 
----
-
-## 👨‍💻 Equipe do Projeto
-
-- **Autor:** Sérgio Luís de Oliveira Pires ([Currículo Lattes](http://lattes.cnpq.br/6560673234797856))
-- **Orientador:** Prof. Leandro Soares de Sousa ([Currículo Lattes](http://lattes.cnpq.br/5733271257229469))
-- **Instituições:** UFF – Instituto de Computação / Fundação CECIERJ
+Detalhes específicos de implementação, regras de negócio e resultados serão apresentados formalmente na versão final do TCC a ser submetida à banca.
 
 ---
 
-## 📑 Referências principais
+## 📍 Onde encontrar o que é importante
 
-- ManualTCCUFF.pdf – Manual de Apresentação de Trabalhos Monográficos da UFF
-- Guia_do_TCC.pdf – Guia do TCC – Tecnologia em Sistemas de Computação/UFF
-
----
-
-## 💬 Como contribuir ou obter suporte
-
-Sugestões, correções ou dúvidas sobre o projeto podem ser encaminhadas via [GitHub Issues](https://github.com/slpires/tcc/issues) ou pelo canal de contato indicado na landing page oficial do sistema.
+- **Sobre o Projeto:** visão geral do TCC e objetivo acadêmico.
+- **Sobre o Sistema:** resumo técnico do protótipo (MVP).
+- **Equipe:** informações sobre autor, orientador e instituições envolvidas.
+- **Referências:** principais documentos institucionais utilizados.
+- **Repositório & Suporte:** acesso ao código-fonte, issues e canal de contato.
 
 ---
 
-*Esta Wiki será constantemente atualizada durante o desenvolvimento do TCC, em conformidade com as diretrizes acadêmicas e de boas práticas do projeto.*
+## 💬 Em caso de dúvidas
 
----
+Sugestões, correções ou dúvidas podem ser registradas via:
+
+- **GitHub Issues:** https://github.com/slpires/tcc/issues
+
+Esta Wiki será ajustada de forma incremental até a entrega final do TCC.
